@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+bd144fc617790cdf1f4d97cb6bf9e21792d88106543d672b25baaa791358f3d5  sc_puzzle_recommended_win_lin_v1.0.0.zip
+619f4f46e89c2a1cf59bdf98c26ac7a9423edf1b7215da3e31d0a62eadb6ad33  install_puzzle_recommended.ps1
